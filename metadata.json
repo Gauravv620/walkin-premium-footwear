@@ -1,0 +1,6 @@
+{
+  "name": "Walkin Premium Sneakers Store",
+  "description": "A premium black-and-white themed e-commerce experience for Walkin, a luxury sneaker brand, featuring custom size selectors, advanced filtering, full shopping cart management, and interactive checkout interfaces.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
